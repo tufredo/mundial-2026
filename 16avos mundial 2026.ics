@@ -1,0 +1,186 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tufre//Mundial 2026 16avos//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Mundial 2026 · 16avos de Final
+X-WR-CALDESC:Dieciseisavos de final del Mundial 2026 - Horario Lima/Perú
+X-WR-TIMEZONE:America/Lima
+
+BEGIN:VEVENT
+UID:wc2026-r32-01@tufre
+DTSTAMP:20260629T000000Z
+DTSTART;TZID=America/Lima:20260628T140000
+DTEND;TZID=America/Lima:20260628T160000
+SUMMARY:🇿🇦 Sudáfrica vs 🇨🇦 Canadá · 16avos de Final
+DESCRIPTION:Sudáfrica vs Canadá\n16avos de Final — Mundial 2026\nSoFi Stadium, Los Ángeles
+LOCATION:SoFi Stadium, Los Ángeles
+CATEGORIES:Fútbol,Mundial 2026
+END:VEVENT
+
+BEGIN:VEVENT
+UID:wc2026-r32-02@tufre
+DTSTAMP:20260629T000000Z
+DTSTART;TZID=America/Lima:20260629T120000
+DTEND;TZID=America/Lima:20260629T140000
+SUMMARY:🇧🇷 Brasil vs 🇯🇵 Japón · 16avos de Final
+DESCRIPTION:Brasil vs Japón\n16avos de Final — Mundial 2026\nNRG Stadium, Houston
+LOCATION:NRG Stadium, Houston
+CATEGORIES:Fútbol,Mundial 2026
+END:VEVENT
+
+BEGIN:VEVENT
+UID:wc2026-r32-03@tufre
+DTSTAMP:20260629T000000Z
+DTSTART;TZID=America/Lima:20260629T153000
+DTEND;TZID=America/Lima:20260629T173000
+SUMMARY:🇩🇪 Alemania vs 🇵🇾 Paraguay · 16avos de Final
+DESCRIPTION:Alemania vs Paraguay\n16avos de Final — Mundial 2026\nGillette Stadium, Boston/Foxborough
+LOCATION:Gillette Stadium, Boston/Foxborough
+CATEGORIES:Fútbol,Mundial 2026
+END:VEVENT
+
+BEGIN:VEVENT
+UID:wc2026-r32-04@tufre
+DTSTAMP:20260629T000000Z
+DTSTART;TZID=America/Lima:20260629T200000
+DTEND;TZID=America/Lima:20260629T220000
+SUMMARY:🇳🇱 Países Bajos vs 🇲🇦 Marruecos · 16avos de Final
+DESCRIPTION:Países Bajos vs Marruecos\n16avos de Final — Mundial 2026\nEstadio BBVA, Monterrey
+LOCATION:Estadio BBVA, Monterrey
+CATEGORIES:Fútbol,Mundial 2026
+END:VEVENT
+
+BEGIN:VEVENT
+UID:wc2026-r32-05@tufre
+DTSTAMP:20260629T000000Z
+DTSTART;TZID=America/Lima:20260630T120000
+DTEND;TZID=America/Lima:20260630T140000
+SUMMARY:🇨🇮 Costa de Marfil vs 🇳🇴 Noruega · 16avos de Final
+DESCRIPTION:Costa de Marfil vs Noruega\n16avos de Final — Mundial 2026\nAT&T Stadium, Dallas/Arlington
+LOCATION:AT&T Stadium, Dallas/Arlington
+CATEGORIES:Fútbol,Mundial 2026
+END:VEVENT
+
+BEGIN:VEVENT
+UID:wc2026-r32-06@tufre
+DTSTAMP:20260629T000000Z
+DTSTART;TZID=America/Lima:20260630T160000
+DTEND;TZID=America/Lima:20260630T180000
+SUMMARY:🇫🇷 Francia vs 🇸🇪 Suecia · 16avos de Final
+DESCRIPTION:Francia vs Suecia\n16avos de Final — Mundial 2026\nMetLife Stadium, Nueva York/NJ
+LOCATION:MetLife Stadium, Nueva York/NJ
+CATEGORIES:Fútbol,Mundial 2026
+END:VEVENT
+
+BEGIN:VEVENT
+UID:wc2026-r32-07@tufre
+DTSTAMP:20260629T000000Z
+DTSTART;TZID=America/Lima:20260630T200000
+DTEND;TZID=America/Lima:20260630T220000
+SUMMARY:🇲🇽 México vs 🇪🇨 Ecuador · 16avos de Final
+DESCRIPTION:México vs Ecuador\n16avos de Final — Mundial 2026\nEstadio Azteca, Ciudad de México
+LOCATION:Estadio Azteca, Ciudad de México
+CATEGORIES:Fútbol,Mundial 2026
+END:VEVENT
+
+BEGIN:VEVENT
+UID:wc2026-r32-08@tufre
+DTSTAMP:20260629T000000Z
+DTSTART;TZID=America/Lima:20260701T110000
+DTEND;TZID=America/Lima:20260701T130000
+SUMMARY:🏴󠁧󠁢󠁥󠁮󠁧󠁿 Inglaterra vs 🇨🇩 RD Congo · 16avos de Final
+DESCRIPTION:Inglaterra vs RD Congo\n16avos de Final — Mundial 2026\nMercedes-Benz Stadium, Atlanta
+LOCATION:Mercedes-Benz Stadium, Atlanta
+CATEGORIES:Fútbol,Mundial 2026
+END:VEVENT
+
+BEGIN:VEVENT
+UID:wc2026-r32-09@tufre
+DTSTAMP:20260629T000000Z
+DTSTART;TZID=America/Lima:20260701T150000
+DTEND;TZID=America/Lima:20260701T170000
+SUMMARY:🇧🇪 Bélgica vs 🇸🇳 Senegal · 16avos de Final
+DESCRIPTION:Bélgica vs Senegal\n16avos de Final — Mundial 2026\nLumen Field, Seattle
+LOCATION:Lumen Field, Seattle
+CATEGORIES:Fútbol,Mundial 2026
+END:VEVENT
+
+BEGIN:VEVENT
+UID:wc2026-r32-10@tufre
+DTSTAMP:20260629T000000Z
+DTSTART;TZID=America/Lima:20260701T190000
+DTEND;TZID=America/Lima:20260701T210000
+SUMMARY:🇺🇸 Estados Unidos vs 🇧🇦 Bosnia-Herz. · 16avos de Final
+DESCRIPTION:Estados Unidos vs Bosnia y Herzegovina\n16avos de Final — Mundial 2026\nLevi's Stadium, San Francisco
+LOCATION:Levi's Stadium, San Francisco
+CATEGORIES:Fútbol,Mundial 2026
+END:VEVENT
+
+BEGIN:VEVENT
+UID:wc2026-r32-11@tufre
+DTSTAMP:20260629T000000Z
+DTSTART;TZID=America/Lima:20260702T140000
+DTEND;TZID=America/Lima:20260702T160000
+SUMMARY:🇪🇸 España vs 🇦🇹 Austria · 16avos de Final
+DESCRIPTION:España vs Austria\n16avos de Final — Mundial 2026\nSoFi Stadium, Los Ángeles
+LOCATION:SoFi Stadium, Los Ángeles
+CATEGORIES:Fútbol,Mundial 2026
+END:VEVENT
+
+BEGIN:VEVENT
+UID:wc2026-r32-12@tufre
+DTSTAMP:20260629T000000Z
+DTSTART;TZID=America/Lima:20260702T180000
+DTEND;TZID=America/Lima:20260702T200000
+SUMMARY:🇵🇹 Portugal vs 🇭🇷 Croacia · 16avos de Final
+DESCRIPTION:Portugal vs Croacia\n16avos de Final — Mundial 2026\nBMO Field, Toronto
+LOCATION:BMO Field, Toronto
+CATEGORIES:Fútbol,Mundial 2026
+END:VEVENT
+
+BEGIN:VEVENT
+UID:wc2026-r32-13@tufre
+DTSTAMP:20260629T000000Z
+DTSTART;TZID=America/Lima:20260702T220000
+DTEND;TZID=America/Lima:20260703T000000
+SUMMARY:🇨🇭 Suiza vs 🇩🇿 Argelia · 16avos de Final
+DESCRIPTION:Suiza vs Argelia\n16avos de Final — Mundial 2026\nBC Place, Vancouver
+LOCATION:BC Place, Vancouver
+CATEGORIES:Fútbol,Mundial 2026
+END:VEVENT
+
+BEGIN:VEVENT
+UID:wc2026-r32-14@tufre
+DTSTAMP:20260629T000000Z
+DTSTART;TZID=America/Lima:20260703T130000
+DTEND;TZID=America/Lima:20260703T150000
+SUMMARY:🇦🇺 Australia vs 🇪🇬 Egipto · 16avos de Final
+DESCRIPTION:Australia vs Egipto\n16avos de Final — Mundial 2026\nAT&T Stadium, Dallas/Arlington
+LOCATION:AT&T Stadium, Dallas/Arlington
+CATEGORIES:Fútbol,Mundial 2026
+END:VEVENT
+
+BEGIN:VEVENT
+UID:wc2026-r32-15@tufre
+DTSTAMP:20260629T000000Z
+DTSTART;TZID=America/Lima:20260703T170000
+DTEND;TZID=America/Lima:20260703T190000
+SUMMARY:🇦🇷 Argentina vs 🇨🇻 Cabo Verde · 16avos de Final
+DESCRIPTION:Argentina vs Cabo Verde\n16avos de Final — Mundial 2026\nHard Rock Stadium, Miami Gardens
+LOCATION:Hard Rock Stadium, Miami Gardens
+CATEGORIES:Fútbol,Mundial 2026
+END:VEVENT
+
+BEGIN:VEVENT
+UID:wc2026-r32-16@tufre
+DTSTAMP:20260629T000000Z
+DTSTART;TZID=America/Lima:20260703T203000
+DTEND;TZID=America/Lima:20260703T223000
+SUMMARY:🇨🇴 Colombia vs 🇬🇭 Ghana · 16avos de Final
+DESCRIPTION:Colombia vs Ghana\n16avos de Final — Mundial 2026\nArrowhead Stadium, Kansas City
+LOCATION:Arrowhead Stadium, Kansas City
+CATEGORIES:Fútbol,Mundial 2026
+END:VEVENT
+
+END:VCALENDAR
